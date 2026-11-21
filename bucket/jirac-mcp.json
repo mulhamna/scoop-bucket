@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Typed Jira MCP server built in Rust.",
   "homepage": "https://github.com/mulhamna/jira-commands",
   "license": [
@@ -23,12 +23,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mulhamna/jira-commands/releases/download/jira-mcp-v3.1.0/jirac-mcp-windows-x86_64.zip",
-      "hash": "a1ba347345c7a0d9202b1d8b237540ea077cf35802da095cc01140ebd944dfb4"
+      "url": "https://github.com/mulhamna/jira-commands/releases/download/jira-mcp-v3.2.0/jirac-mcp-windows-x86_64.zip",
+      "hash": "3524326655e154bb42ab297f4511c5d1effb68a017ac27d6ae2f93f2e8a14f7b"
     },
     "arm64": {
-      "url": "https://github.com/mulhamna/jira-commands/releases/download/jira-mcp-v3.1.0/jirac-mcp-windows-aarch64.zip",
-      "hash": "b88529e0fcc37a57eab20e834a8ad55790f263f7fa7a678e49b074683fc50eb8"
+      "url": "https://github.com/mulhamna/jira-commands/releases/download/jira-mcp-v3.2.0/jirac-mcp-windows-aarch64.zip",
+      "hash": "204f915ee489be9b6327704bf6112527ad82d358db76089b5140092a28876380"
     }
   }
 }
