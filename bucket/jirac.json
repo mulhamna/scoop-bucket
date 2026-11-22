@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Fast Jira CLI and TUI built in Rust.",
   "homepage": "https://github.com/mulhamna/jira-commands",
   "license": [
@@ -22,12 +22,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mulhamna/jira-commands/releases/download/v3.1.0/jirac-windows-x86_64.zip",
-      "hash": "0411fb85625eaccdf518242635bc822cb8dac1ce145c844cdfb6bd6cd0dfae4c"
+      "url": "https://github.com/mulhamna/jira-commands/releases/download/v3.2.0/jirac-windows-x86_64.zip",
+      "hash": "12f2c529fa4b34524e3e75a4158274bbe53f9c045293e5ffab04c49abb405feb"
     },
     "arm64": {
-      "url": "https://github.com/mulhamna/jira-commands/releases/download/v3.1.0/jirac-windows-aarch64.zip",
-      "hash": "485885a7849e0841b8e3b4ab213b5f5b1ed6ef77b21326c6aac3e5ce08233acc"
+      "url": "https://github.com/mulhamna/jira-commands/releases/download/v3.2.0/jirac-windows-aarch64.zip",
+      "hash": "2a8bacb201e6296621427b61593883db5a503db43e992602ac3d540afedbfbf3"
     }
   }
 }
